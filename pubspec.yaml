@@ -37,6 +37,30 @@ dependencies:
   cupertino_icons: ^1.0.6
   file_picker: ^8.0.0
   exif: ^3.0.1
+  flutter_riverpod: ^3.0.0
+  desktop_drop: ^0.6.1
+  menu_bar: ^0.5.3
+  desktop_multi_window: ^0.2.1
+  image: ^4.5.4
+  flutter_secure_storage: ^8.0.0
+  path_provider: ^2.1.5
+  shared_preferences: ^2.5.3
+  http: ^1.1.0
+  googleapis: ^15.0.0
+  url_launcher: ^6.3.2
+  google_sign_in: ^7.2.0
+  extension_google_sign_in_as_googleapis_auth: ^3.0.0
+  googleapis_auth: ^1.5.0
+  another_flushbar: ^1.12.32
+  flutter_appauth: ^10.0.0
+  flutter_dotenv: ^6.0.0
+  image_editor: ^1.6.0
+  image_editor_plus: ^1.0.8
+  flutter_context_menu: ^0.3.0
+  image_scaler: ^0.0.2
+  pdfx: ^2.9.2
+
+
 
 dev_dependencies:
   flutter_test:
@@ -48,6 +72,8 @@ dev_dependencies:
   # package. See that file for information about deactivating specific lint
   # rules and activating additional ones.
   flutter_lints: ^3.0.0
+  riverpod_lint: ^3.0.0
+  custom_lint: ^0.8.0
 
 # For information on the generic Dart part of this file, see the
 # following page: https://dart.dev/tools/pub/pubspec
@@ -60,7 +86,13 @@ flutter:
   # the material Icons class.
   uses-material-design: true
   assets:
-    - assets/images/logo_comp.png
+    - assets/images/back_attach2.png
+    - assets/images/back_detach2.png
+    - assets/images/front_attach2.png
+    - assets/images/front_detach2.png
+    - assets/images/ohWhatASxxx.png
+    - config/option.json
+    - .env
 
   # To add assets to your application, add an assets section, like this:
   # assets:
